@@ -99,10 +99,10 @@ users.users.myuser.hashedPasswordFile = config.age.secrets.myuser-pw.path;
 
 ```nix
 # WRONG — breaks service state migrations, can corrupt databases
-system.stateVersion = "25.05";  # changed from original "24.11"
+system.stateVersion = "26.05";  # changed from original "25.11"
 
 # RIGHT — set once at install, never change
-system.stateVersion = "24.11";  # original value, leave it
+system.stateVersion = "25.11";  # original value, leave it
 ```
 
 ### Not limiting boot entries — `/boot` fills up silently

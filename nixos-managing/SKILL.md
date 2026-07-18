@@ -148,7 +148,7 @@ man configuration.nix | grep -A3 "PasswordAuthentication"
 
 **Or use the web** (version-specific, always available):
 - `https://search.nixos.org/options` — search by option name, filterable by channel
-- Check the channel matching your `nixpkgs.url` (e.g. `nixos-25.05`)
+- Check the channel matching your `nixpkgs.url` (e.g. `nixos-26.05`)
 
 **Workflow when unsure about an option:**
 1. Check `search.nixos.org/options` for the option name and correct path

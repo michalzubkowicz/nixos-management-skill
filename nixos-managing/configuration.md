@@ -46,7 +46,7 @@ nixos-option boot.loader.systemd-boot.configurationLimit
 
 **Method 2: search.nixos.org (any machine)**
 - Go to `https://search.nixos.org/options`
-- Select the correct channel (match your `nixpkgs.url`, e.g. `nixos-25.05`)
+- Select the correct channel (match your `nixpkgs.url`, e.g. `nixos-26.05`)
 - Search the option name — shows exact path, type, default, and since which version
 
 **Method 3: nix eval (on NixOS host or machine with nixpkgs)**
@@ -85,9 +85,9 @@ Some commonly confused renames:
   description = "NixOS system configuration";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     home-manager = {
-      url = "github:nix-community/home-manager/release-25.05";
+      url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";  # avoid duplicate nixpkgs
     };
   };
@@ -170,11 +170,33 @@ Everything else (the `follows`, the `nixosSystem` call) stays the same. The cool
 on by default for Determinate Nix users and for the bare `nixpkgs` flake registry entry, so you
 only need this when you pin the input explicitly.
 
+### Variant: Determinate Secure Packages (enterprise, paid)
+
+A curated Nixpkgs 26.05 package set (~10K packages) with enterprise supply-chain guarantees,
+sold by Determinate Systems. Goes beyond the cooldown buffer: SLA-backed CVE remediation,
+cryptographically signed packages, full binary cache coverage via FlakeHub Cache, and a
+`flakebom` CLI that emits a CycloneDX SBOM. An optional FIPS variant ships compliant crypto
+(OpenSSL, GnuTLS). Drop-in — swap the `nixpkgs` input:
+
+```nix
+inputs = {
+  # curated + signed + SLA (requires a Determinate subscription)
+  nixpkgs.url = "https://flakehub.com/f/DeterminateSystems/secure-packages-26.05/0";
+
+  # or the FIPS-compliant variant
+  # nixpkgs.url = "https://flakehub.com/f/DeterminateSystems/secure-packages-26.05-fips/0";
+};
+```
+
+Use this only when you need commercial support/compliance (SLA, SBOM, FIPS, signatures). For a
+free supply-chain buffer, the cooldown mirror above is enough. See
+[Determinate Systems: Secure Packages 26.05](https://determinate.systems/blog/determinate-secure-packages-26-05/).
+
 ### Using two nixpkgs (stable + unstable)
 
 ```nix
 inputs = {
-  nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+  nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
   nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 };
 

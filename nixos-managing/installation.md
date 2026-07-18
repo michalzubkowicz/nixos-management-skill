@@ -220,7 +220,7 @@ boot.loader.grub = {
 **Set once at install time. Never change it.**
 
 ```nix
-system.stateVersion = "25.05";   # set to NixOS version at time of install
+system.stateVersion = "26.05";   # set to NixOS version at time of install
 ```
 
 - Controls migration behavior for stateful services (databases write paths, PostgreSQL data dirs, etc.)
@@ -236,7 +236,7 @@ system.stateVersion = "25.05";   # set to NixOS version at time of install
 # flake.nix
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     # Variant: swap to the weekly-cooldown mirror for a 7-day supply chain buffer
     # nixpkgs.url = "https://flakehub.com/f/DeterminateSystems/nixpkgs-weekly/0.1";
     # See configuration.md "Variant: nixpkgs weekly cooldown" for details.

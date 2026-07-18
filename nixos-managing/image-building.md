@@ -62,7 +62,7 @@ ls -lh result/iso/
   i18n.defaultLocale = "en_US.UTF-8";
   time.timeZone = "UTC";
 
-  system.stateVersion = "25.05";
+  system.stateVersion = "26.05";
 }
 ```
 

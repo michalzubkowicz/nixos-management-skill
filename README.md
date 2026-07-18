@@ -163,12 +163,13 @@ Contributions welcome via pull request — bump the `version` in `.claude-plugin
 
 ## Sources
 
-The skill is distilled from the following public sources (snapshotted April 2026):
+The skill is distilled from the following public sources (snapshotted April 2026, refreshed July 2026 for NixOS 26.05):
 
 - [NixOS Manual](https://nixos.org/manual/nixos/stable/) — official documentation
 - [NixOS Wiki](https://wiki.nixos.org/) — practical recipes and tooling
 - [nix.dev](https://nix.dev/guides/best-practices.html) — official Nix best practices
 - [NixOS & Flakes Book](https://nixos-and-flakes.thiscute.world/) — comprehensive flakes guide
+- [Nix Diátaxis: The Complete Anthology](https://drive.proton.me/urls/AAEZM85P2G#aE6zwOISu3vN) — community-compiled offline EPUB of the official docs (nix.dev + Nix 2.34.8, NixOS 26.05, Nixpkgs 26.05 manuals, cross-linked); handy for e-reader / offline human reading, not a substitute for verifying options against live sources (it is a point-in-time snapshot)
 - Tool repositories:
   - [disko](https://github.com/nix-community/disko) — declarative disk partitioning
   - [nixos-anywhere](https://github.com/nix-community/nixos-anywhere) — remote installation
